@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.sams.controller.ManageStudentsFormController">
+    <children>
+        <Label layoutX="50.0" layoutY="50.0" text="Registration Number" />
+        <TextField fx:id="txtRegNumber" layoutX="200.0" layoutY="50.0" />
+        <Label layoutX="50.0" layoutY="100.0" text="Name" />
+        <TextField fx:id="txtName" layoutX="200.0" layoutY="100.0" />
+        <Label layoutX="50.0" layoutY="150.0" text="Course" />
+        <ComboBox fx:id="cmbCourse" layoutX="200.0" layoutY="150.0" prefWidth="150.0" />
+        <Label layoutX="50.0" layoutY="200.0" text="Contact" />
+        <TextField fx:id="txtContact" layoutX="200.0" layoutY="200.0" />
+        <Button fx:id="btnSave" layoutX="200.0" layoutY="250.0" onAction="#btnSaveOnAction" text="Save" />
+        <Button fx:id="btnUpdate" layoutX="250.0" layoutY="250.0" onAction="#btnUpdateOnAction" text="Update" />
+        <Button fx:id="btnDelete" layoutX="320.0" layoutY="250.0" onAction="#btnDeleteOnAction" text="Delete" />
+        <TableView fx:id="tblStudents" layoutX="50.0" layoutY="300.0" prefHeight="150.0" prefWidth="700.0">
+            <columns>
+                <TableColumn prefWidth="50.0" text="ID" />
+                <TableColumn prefWidth="150.0" text="Registration Number" />
+                <TableColumn prefWidth="200.0" text="Name" />
+                <TableColumn prefWidth="150.0" text="Course" />
+                <TableColumn prefWidth="150.0" text="Contact" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>
